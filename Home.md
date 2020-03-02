@@ -1,9 +1,8 @@
 |**Programmable Web Project** <br/>   *Spring 2020*||
 |:--------------------------------------: |:----| 
-|**Group Number**|     |                        
-|**Project title** |    |                       
-|Author 1 name|         |                 
-|Author 2 name|         |                
-|Author 3 name|         |                   
-|Author 4 name|         |                               
-|Evaluation mode |      |                   
+|**16**|     |                        
+|**WeatherTalk** |    |                       
+|Juho Sipola|         |                 
+|Atte Jauhiainen|     |                
+|Risto Salminen|         |                                                
+|Final |      |                   
