@@ -91,7 +91,7 @@ You can get a maximum of <strong>1.75 points in this section</strong>
 
 ---
 
-:pencil2: *Write here your description*
+This API is for weather enthusiasts, hobbyists and anybody else who wants to collaborate to create a view of the weather in their area, or wants to find out the current weather status. This API allows users to query and add weather observations that are tied to a location. One may also register a weather station or any automated device which can also add weather observations. The observation query enables you to find the current weather status filtered by an area or a location. It is a weather service powered by a community instead of a central authority.
 
 ## Main concepts and relations
 ---
@@ -138,9 +138,7 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 ---
 
 
-
-:pencil2: *Write here your text and draw the diagram*
-
+In the centre of the API is a concept of a weather observation. An observation has properties such as date, time, temperature, humidity, wind speed and direction etc. Each observation is linked to a user and a location. A user represents the human individual that uses this API and acts as an account to authenticate and authorize access to certain endpoints. An observation can also be connected to an automated device. Each device specifies the date and time for the first time it was activated and the date and time of the latest data sent by it. Each device is connected to a user, which may be connected to multiple devices. A query to the location endpoint will return the nearby observations.
 
 
 ## API uses
@@ -177,7 +175,11 @@ In this section you can get a maximum of <strong>1.75 points</strong>
 </details>
 
 ---
+A typical use case for this API is that one wants to view the weather status in a specific area. This is possible by querying the location-endpoint with "distance" and "timerange" query parameters, which then returns the nearby obsevation data. This can then be visualized by the client.
 
+Another use case is that one adds a new weather observation. This can be done by sending a payload with weather data and location.
+
+One may also add devices that act as automated weather stations. Once these are registered using the device-endpoint, a device token is generated. These devices may then post weather observations as well. 
 
 
 :pencil2: *Write here your text*
