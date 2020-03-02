@@ -121,6 +121,9 @@ You can get a maximum of 2.5 points after completing this section.
 |Users             | /api/users/ | handles user authentication requests |
 |Devices           | /api/devices/ | handles devices authentication requests|
 |Location          |  /api/location/ |      Resource handles location based weather requests|
+|Device groups| /api/groups|Endpoint to group devices into groups|
+|Alert| /api/alerts/|Resource to register alerts on which user will be alerted|
+|Rating|/api/rate/| Resource to rate given observations|
 
 
 
@@ -169,7 +172,10 @@ ___
 |Obervations|`/api/observations/{observation_id}` get observation object with given id|`/api/observations/{observation_id}` update corresponding observation object with given data |Not supported|`/api/observations/` create new observation entry|`/api/observations/{observation_id}` delete observation entry with corresponding id| 
 |Users|`/api/users/{user_id}` get user with given id|`/api/users/{user_id}` update user with corresponding id|Not supported|`/api/users/` create new user |`/api/users/{user_id}` delete user with corresponding id|  
 |Devices|`/api/devices/{device_id}` get device information with corresponding id|`/api/devices/{device_id}`  update device information with corresponding id|Not supported|`/api/devices/` create new device |`/api/devices/{device_id}` delete device with corresponding id|  
-|Location|`/api/locations?coordinates={coordinates}&time={time}&tags={tags}` search weather observation with given parameters|`/api/locations/{location_id}` update corresponding location information with given parameters|Not supported|`/api/locations/` create new location|`/api/locations/{location_id}` delete corresponding location entry| 
+|Location|`/api/locations?coordinates={coordinates}&time={time}&tags={tags}` search weather observation with given parameters|`/api/locations/{location_id}` update corresponding location information with given parameters|Not supported|`/api/locations/` create new location|`/api/locations/{location_id}` delete corresponding location entry|
+|Device groups|`/api/groups/devices?user={user_id}` get all devices groups for given user|`/api/groups/devices/{group_id}` edit given device group|Not supported|`/api/groups/devices` create new device group|`/api/groups/devices/{group_id}` delete device group|
+|Alert|`/api/user/{user_id}/alert?alert={alert_id}` get one or all alerts for user|`/api/user/{user_id}/alert/{alert_id}` update alert trigger for user|Not supported|`/api/user/{user_id}/alert/}` create new alert trigger|`/api/user/{user_id}/alert/{alert_id}` delete given alert trigger|
+|Rating|`/api/observations/{observation_id}/rate?id={rate_id}` get rating(s) for given observation|`/api/observations/{observation_id}/rate/{rate_id}` update rating for observation|Not supported|`/api/observations/{observation_id}/rate` Give a rating for observation|`/api/observations/{observation_id}/rate/{rate_id}/` delete rating for given observation|
 
 
 
