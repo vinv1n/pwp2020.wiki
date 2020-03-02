@@ -117,8 +117,11 @@ You can get a maximum of 2.5 points after completing this section.
 
 |  Resource name       | Resource url | Resource description |
 |:-------------------: |:------------:|:--------------------:|
-|Resource Name 1       |              |                      |
-|Resource Name 2       |              |                      |
+|Observations      | /api/observations/ | handles weather observation requests |
+|Users             | /api/users/ | handles user authentication requests |
+|Devices           | /api/devices/ | handles devices authentication requests|
+|Location          |  /api/location/ |      Resource handles location based weather requests|
+
 
 
 :pencil2: *Draw here your state machine diagram*
@@ -163,11 +166,10 @@ ___
 
 |         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------: |:------:|:-----:|:-------:|:------:|:--------:|
-|Resource Name 1|||||| 
-|Resource Name 2||||||  
-|Resource Name 3||||||  
-|Resource Name 4|||||| 
-|Resource Name 5||||||  
+|Obervations|"/api/observations/{observation_id}" get observation object with given id|"/api/observations/{observation_id}" update corresponding observation object with given data |Not supported|"/api/observations/" create new observation entry|"/api/observations/{observation_id}" delete observation entry with corresponding id| 
+|Users|"/api/users/{user_id}" get user with given id|"/api/users/{user_id}" update user with corresponding id|Not supported|"/api/users/" create new user |"/api/users/{user_id}" delete user with corresponding id|  
+|Devices|"/api/devices/{device_id}" get device information with corresponding id|"/api/devices/{device_id}"  update device information with corresponding id|Not supported|"/api/devices/" create new device |"/api/devices/{device_id}" delete device with corresponding id|  
+|Location|"/api/locations?coordinates={coordinates}&time={time}&tags={tags} search weather observation with given parameters|"/api/locations/{location_id}" update corresponding location information with given parameters|Not supported|"/api/locations/" create new location|"/api/locations/{location_id}" delete corresponding location entry| 
 
 
 
