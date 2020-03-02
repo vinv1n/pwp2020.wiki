@@ -166,10 +166,10 @@ ___
 
 |         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------: |:------:|:-----:|:-------:|:------:|:--------:|
-|Obervations|"/api/observations/{observation_id}" get observation object with given id|"/api/observations/{observation_id}" update corresponding observation object with given data |Not supported|"/api/observations/" create new observation entry|"/api/observations/{observation_id}" delete observation entry with corresponding id| 
-|Users|"/api/users/{user_id}" get user with given id|"/api/users/{user_id}" update user with corresponding id|Not supported|"/api/users/" create new user |"/api/users/{user_id}" delete user with corresponding id|  
-|Devices|"/api/devices/{device_id}" get device information with corresponding id|"/api/devices/{device_id}"  update device information with corresponding id|Not supported|"/api/devices/" create new device |"/api/devices/{device_id}" delete device with corresponding id|  
-|Location|"/api/locations?coordinates={coordinates}&time={time}&tags={tags} search weather observation with given parameters|"/api/locations/{location_id}" update corresponding location information with given parameters|Not supported|"/api/locations/" create new location|"/api/locations/{location_id}" delete corresponding location entry| 
+|Obervations|`/api/observations/{observation_id}` get observation object with given id|`/api/observations/{observation_id}` update corresponding observation object with given data |Not supported|`/api/observations/` create new observation entry|`/api/observations/{observation_id}` delete observation entry with corresponding id| 
+|Users|`/api/users/{user_id}` get user with given id|`/api/users/{user_id}` update user with corresponding id|Not supported|`/api/users/` create new user |`/api/users/{user_id}` delete user with corresponding id|  
+|Devices|`/api/devices/{device_id}` get device information with corresponding id|`/api/devices/{device_id}`  update device information with corresponding id|Not supported|`/api/devices/` create new device |`/api/devices/{device_id}` delete device with corresponding id|  
+|Location|`/api/locations?coordinates={coordinates}&time={time}&tags={tags}` search weather observation with given parameters|`/api/locations/{location_id}` update corresponding location information with given parameters|Not supported|`/api/locations/` create new location|`/api/locations/{location_id}` delete corresponding location entry| 
 
 
 
