@@ -181,9 +181,11 @@ Another use case is that one adds a new weather observation. This can be done by
 
 One may also add devices that act as automated weather stations. Once these are registered using the device-endpoint, a device token is generated. These devices may then post weather observations as well. 
 
-
-:pencil2: *Write here your text*
-
+Two different clients are supported from the beginning:
+<ul>
+<li>A browser client for everyday users and device management</li>
+<li>A python/CLI client for automating the posting of observations</li>
+</ul>
 
 
 ## Related work
