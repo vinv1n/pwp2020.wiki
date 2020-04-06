@@ -177,9 +177,22 @@ In this section you can get a maximum of <strong>1.75 points</strong>
 ---
 A typical use case for this API is that one wants to view the weather status in a specific area. This is possible by querying the location-endpoint with "distance" and "timerange" query parameters, which then returns the nearby obsevation data. This can then be visualized by the client.
 
+The weather data can look like this
+
+```
+humidity = float or integer value of air humidity
+temperature = float of integer value of air temperature
+pressure = float of integer value of air pressure
+wind = float of integer of wind speed
+wind_direction = String representing wind direction 
+condition = String representing weather type for example 'Sunny'
+```
+
 Another use case is that one adds a new weather observation. This can be done by sending a payload with weather data and location.
 
-One may also add devices that act as automated weather stations. Once these are registered using the device-endpoint, a device token is generated. These devices may then post weather observations as well. 
+One may also add devices that act as automated weather stations. Once these are registered using the device-endpoint, a device token is generated. These devices may then post weather observations as well.
+
+WeatherTalk API can be used for example to collect and create weather information from given location to see if weather conditions of selected location are optimal for some activity like skiing. WeatherTalk API can also be used to generate weather observations overtime from which user is able to view weather changes.
 
 Two different clients are supported from the beginning:
 <ul>
