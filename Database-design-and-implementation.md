@@ -108,12 +108,59 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 
 :pencil2: *The table can have the following structure*
 
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+
+All the models have a id that is a primary key for database item. Primary key is integer that cannot be null and it has to be unique. If relations are made Foreing keys always point to this field.
+
+### User
+
+User model contains information about the user(s) of the WeatherTalh API. Model have unique information about the user, from which user can be identified.
+
+|*Name* | *Type*|*Restrictions*|*Description*|*Characteristics* | *Links*|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
+|name|String|A string that is not null|Unique name of the user ie username|must be unique and not null|Does not have relations| 
+|password|String|String that is hashable|Hash(sha512) string of user's password|password cannot be null|password does not have relations| 
+|observations|One to many relation|Has to be instance of Observation|Observations made by user|Unique instance of Observation created by user|Relation to Observation's field user(back populates)|
+|devices|One to many relation|Has to be instance of Device|Devices that given user have registered|Has to have unique instances of Device model|Relation(Foreing key) to Device's user_id field|
+|devive_groups|One to many relation|Has to be instance of DeviceGroup|Group of devices created by user|Has to have unique instances of DeviceGroups|Relation(Foreing key) to DeviceGroups's user_id field|
+
+### Observation
+
+Weather observations made by user or device. Contains information about weather conditions in given location at given time.
+
+|*Name* | *Type*|*Restrictions*|*Description*|*Characteristics* | *Links*|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|humidity|Float|Has to be float or integer|Air humidity from observation|Can be null|Does not have relations| 
+|temperature|Float|Has to be float, integer, or null|Tempature of observation|can be null|Does not have relations| 
+|pressure|Float|||Can be null|Does not have relations| 
+|wind|Float|Has to be float, integer, or null|Measured wind speed|Can be null|Does not have relations|
+|wind_direction|String|Can be string or null|Measured wind direction|Can be null|Does not have relations|
+|condition|Enum|Has to be one of precreated contitions or null|Enum descripting weather condidtions|Can have only values that dfined in WeatherTypes|Does not have relations|
+|description|String|Does not have restrictions|Free description of observation|can be null or empty|Does not have relations| 
+|user_id|Integer|Has to be unique and not null integer|Foreing key to user's id whom has made the observation|Not null, unique, Forein key|Forein key to user's id field|
+|user|One to One relation to Users|Has to be instance User|Relation to user that has made the observation|Not null and unique|Foreing key to the user's id| 
+|longitude|String|Has to be a string|String representing latitude of observation's location|optional can be null|Does not have relations| 
+|latitude|String|Has to be a string|String representing longitude of observation's location|optional can be null|Does not have relations|     
+
+### Device
+
+Device is model that represents devices that user is able to register and create. This model contais all needed information about those devices.
+
+|*Name* | *Type*|*Restrictions*|*Description*|*Characteristics* | *Links*|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|name|String|Have to be a string and not null|Name of the device|Not null string in utf-8 encoding|Does not have relations| 
+|user_id|Integer|Can only be interger|Unique interger that is not which have Foreing key to user's id|Unique, not null, Foreing key|Relation to user's id by Foreing key|
+|device_groups|Many to many relation|Has to be DeviceGroup instance|List of DeviceGroups that Device belongs to|Not null, Foreing key to device group's id|Many to Many relation to DeviceGroup, Foreing key|  
+
+
+### DeviceGroup
+
+DeviceGroup represents groups of devices specified by user. Model has a name and list of devices that are members if that group.
+
+|*Name* | *Type*|*Restrictions*|*Description*|*Characteristics* | *Links*|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|name|String|Has to be utf-8 encoded string|String representing name of the device group|Not null|Does not have relations| 
+|user_id|Interger|Has to be unique integer|Foreing key to the user's id field|Not null, unique|Foreing key to user's id field|
+|members|Many to Many relation|Has to have instances of Device|List of devices that belong to this DeviceGroup|Accepts only instances of Device model|Many to Many relation to Device, Foreing keys to device's id field|  
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
