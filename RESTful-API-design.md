@@ -326,6 +326,60 @@ You can get a maximum of 8.0 points in this section:
 
 :pencil2: *Write here your text*
 
+The API has quite a uniform interface,
+because every resource can be manipulated through
+the standard HTTP requests, namely
+created via a POST request,
+viewed via a GET request,
+manipulated via a PUT request,
+and deleted via a DELETE request.
+Of course, not every resource supports all of these
+for design and sensibility reasons.
+
+The resources exposed by the API are quite connected.
+For example, an observation representation contains
+information about which device submitted the observation
+and links to for example
+to the other observations submitted by the particular device
+and to other observations made in the same location.
+A device resource in turn contains links to
+the observations made by the device and
+to the device group that the device may belong to.
+The device group then contains links to all the
+devices that belong to that group.
+The user resource is a bit more isolated,
+and actually not really well connected,
+partly by design.
+It is not completely isolated though,
+because the user resource contains links to
+the device groups owned by the particular user and
+to the individual devices owned by the user.
+However, none of the other resources contain
+any links to a user resource, because we do not
+wish to expose the identity of an individual who
+makes observations or owns devices or device groups
+to other individuals using the API.
+On the other hand, the device and device group resources
+could contain links to the user that owns those resources,
+because by design these resources are only accessible by
+the user owning them, as is also the user resource.
+The concept of a user is needed to be able to submit
+weather observations through the API, especially
+if this kind of API would ever be accessible by
+the general public.
+Of course, in our implementation, the user is also
+needed for managing the device groups and devices
+that can be registered to the service for submitting
+weather observations programmatically and
+in a manageable manner.
+
+The API is stateless, because none of the resources
+hold any kind of a state in the server side.
+For certain tasks, the client doing operations
+must be authenticated, but that is achieved by
+using a token, which means that the state is
+only on the client side.
+
 
 
 ## Resources allocation
