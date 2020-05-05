@@ -127,8 +127,7 @@ You can get a maximum of 2.5 points after completing this section.
 | User's device groups    | `/api/users/{user_id}/groups/`              | Get device groups belonging to a particular user. |
 
 
-
-:pencil2: *Draw here your state machine diagram*
+<img src="uploads/weathertalk-api.png"></img>
 
 
 
