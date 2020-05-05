@@ -77,6 +77,42 @@ You can get a maximum of 1.0 points in this section:
 
 ---
 
+The client application
+that is meant for
+interacting with the WeatherTalk API
+attempts to provide the user with
+the basic functionalities of the API,
+namely submitting and viewing
+weather observations.
+To keep the client application
+relatively simple, there is no
+authentication or creation of user
+profile needed to be able to use
+the application.
+The user can therefore only
+submit weather observations
+and view weather observations
+with the client.
+This however means that none
+of the other functionalities
+provided by the API,
+including the user profiles,
+submitting weather observations
+with devices and
+managing the devices with device groups
+are not supported by the client.
+
+The ultimate purpose of the client
+is to be a simple client for demonstrating
+the core functionality of the WeatherTalk API.
+A user would like to use this client, because
+they can easily submit weather observations
+and view all the weather observations
+submitted through the API.
+Unfortunately, the client does not provide any
+visualisations or statistical descriptions
+of the weather data.
+
 ### Functional requirements
 
 ---
@@ -112,11 +148,16 @@ You can get a maximum of 2.0 points in this section:
 
 ---
 
+<img src="uploads/weathertalk-client-usecases.png"></img>
 
-
-:pencil2: *Write here your text*
-
-
+The "create weather observations" use case
+creates weather observations through the API.
+The "view weather observations" use case
+allows the user to view
+either all the weather observations
+or to filter the weather observations
+based on location, time, or other similar measures
+from the API.
 
 ## Client design
 ### GUI layout
