@@ -122,9 +122,8 @@ You can get a maximum of 2.5 points after completing this section.
 | User item               | `/api/users/{user_id}`                      | A single user. |
 | Device collection       | `/api/devices/`                             | Register new devices. |
 | Device item             | `/api/devices/{device_id}`                  | Manage the devices. |
-| Device group collection | `/api/groups/`                              | Create new device groups. |
-| Device group item       | `/api/groups/{group_id}`                    | Manage the device groups. |
-| User's device groups    | `/api/users/{user_id}/groups/`              | Get device groups belonging to a particular user. |
+| User's group collection | `/api/users/{user_id}/groups/`              | Manage device groups belonging to a particular user. |
+| User's group item       | `/api/users/{user_id}/groups/{group_id}`    | Manage a particular device group belonging to a particular user. |
 
 
 <img src="uploads/weathertalk-api.png"></img>
@@ -173,9 +172,8 @@ ___
 | `/api/users/{user_id}`                      | get information of a specific user | modify information of a specific user | not supported | not supported | delete a specific user |
 | `/api/devices/`                             | not supported | not supported | not supported | create a new device | not supported |
 | `/api/devices/{device_id}`                  | get information of a specific device | update information of a specific device | not supported | not supported | delete a specific device |
-| `/api/groups/`                              | not supported | not supported | not supported | create a new device group | not supported |
-| `/api/groups/{group_id}`                    | get information of a specific device group | update information of a specific device group | not supported | not supported | delete a specific device group |
-| `/api/users/{user_id}/groups/`              | get device groups belonging to a specific user | not supported | not supported | not supported | not supported |
+| `/api/users/{user_id}/groups/`              | get device groups belonging to a specific user | not supported | not supported | create a new device group belonging to a specific user | not supported |
+| `/api/users/{user_id}/groups/{group_id}`    | get information of a specific device group belonging to a specific user | update information of a specific device group belonging to a specific user | not supported | not supported | delete a specific device group belonging to a specific user |
 
 
 
@@ -305,9 +303,6 @@ The API is addressed, because every one of the resources
 it exposes can be addressed uniquely.
 For example, observations and users can be found
 at their own URIs.
-Additionally, the user's device group resource can
-be addressed from two URIs, namely from the
-device group collection and behind the user resource.
 
 The API has quite a uniform interface,
 because every resource can be manipulated through
