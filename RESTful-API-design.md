@@ -113,19 +113,6 @@ You can get a maximum of 2.5 points after completing this section.
 
 ---
 
-Original table.
-
-|  Resource name       | Resource url | Resource description |
-|:-------------------: |:------------:|:--------------------:|
-|Observations  | /api/observations/ | handles weather observation requests |
-|Users         | /api/users/        | handles user authentication requests |
-|Devices       | /api/devices/      | handles devices authentication requests |
-|Location      | /api/location/     | Resource handles location based weather requests |
-|Device groups | /api/groups        | Endpoint to group devices into groups |
-|Alert         | /api/alerts/       | Resource to register alerts on which user will be alerted |
-|Rating        | /api/rate/         | Resource to rate given observations |
-
-Possibly a more accurate table.
 
 | Resource                | URI          | Description          |
 |:-----------------------:|:------------:|:--------------------:|
@@ -135,15 +122,9 @@ Possibly a more accurate table.
 | User item               | `/api/users/{user_id}`                      | A single user. |
 | Device collection       | `/api/devices/`                             | Register new devices. |
 | Device item             | `/api/devices/{device_id}`                  | Manage the devices. |
-| Location collection     | `/api/locations/?coordinates={coordinates}&time={time}&tags={tags}` | Query weather observations based on the location and create new locations. |
-| Location item           | `/api/locations/{location_id}`              | Manage the locations. |
 | Device group collection | `/api/groups/`                              | Create new device groups. |
 | Device group item       | `/api/groups/{group_id}`                    | Manage the device groups. |
 | User's device groups    | `/api/users/{user_id}/groups/`              | Get device groups belonging to a particular user. |
-| User's alert collection | `/api/user/{user_id}/alerts/`               | List and create new alerts. |
-| User's alert item       | `/api/user/{user_id}/alerts/{alert_id}`     | Manage the alerts of a user. |
-| Rating collection       | `/api/observations/{observation_id}/rates/` | List and create ratings of an observation. |
-| Rating item             | `/api/observations/{observation_id}/rates/{rate_id}` | Manage the rating of an observation. |
 
 
 
@@ -193,15 +174,9 @@ ___
 | `/api/users/{user_id}`                      | get information of a specific user | modify information of a specific user | not supported | not supported | delete a specific user |
 | `/api/devices/`                             | not supported | not supported | not supported | create a new device | not supported |
 | `/api/devices/{device_id}`                  | get information of a specific device | update information of a specific device | not supported | not supported | delete a specific device |
-| `/api/locations/?coordinates={coordinates}&time={time}&tags={tags}` | search weather observations based on coordinates, time or location tags | not supported | not supported | create a new location | not supported |
-| `/api/locations/{location_id}`              | get information of a specific location | update information of a specific location | not supported | not supported | delete a specific location |
 | `/api/groups/`                              | not supported | not supported | not supported | create a new device group | not supported |
 | `/api/groups/{group_id}`                    | get information of a specific device group | update information of a specific device group | not supported | not supported | delete a specific device group |
 | `/api/users/{user_id}/groups/`              | get device groups belonging to a specific user | not supported | not supported | not supported | not supported |
-| `/api/users/{user_id}/alerts/`               | get alerts of a specific user | not supported | not supported | create a new alert for a specific user | not supported |
-| `/api/users/{user_id}/alerts/{alert_id}`     | get information of a specific alert of a specific user | update information of a specific alert of a specific user | not supported | not supported | delete a specific alert of a specific user |
-| `/api/observations/{observation_id}/rates/` | get ratings of a specific weather observation | not supported | not supported | rate a specific weather observation | not supported |
-| `/api/observations/{observation_id}/rates/{rate_id}` | get information of a specific rating of a specific weather observation | update information of a specific rating of a specific weather observation | not supported | not supported | delete a specific rating of a specific weather observation |
 
 
 
@@ -325,6 +300,15 @@ You can get a maximum of 8.0 points in this section:
 
 
 :pencil2: *Write here your text*
+
+
+The API is addressed, because every one of the resources
+it exposes can be addressed uniquely.
+For example, observations and users can be found
+at their own URIs.
+Additionally, the user's device group resource can
+be addressed from two URIs, namely from the
+device group collection and behind the user resource.
 
 The API has quite a uniform interface,
 because every resource can be manipulated through
