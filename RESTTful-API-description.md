@@ -140,6 +140,8 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 In the centre of the API is a concept of a weather observation. An observation has properties such as date, time, temperature, humidity, wind speed and direction etc. Each observation is linked to a user and a location. A user represents the human individual that uses this API and acts as an account to authenticate and authorize access to certain endpoints. An observation can also be connected to an automated device. Each device specifies the date and time for the first time it was activated and the date and time of the latest data sent by it. Each device is connected to a user, which may be connected to multiple devices. A query to the location endpoint will return the nearby observations.
 
+<img src="uploads/weathertalk-concepts.png"></img>
+
 
 ## API uses
 ---
