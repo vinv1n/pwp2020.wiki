@@ -240,8 +240,56 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 
 
 
-:pencil2: *Write here your text*
+One example of a similar API than ours is
+[OpenWeatherMap](https://openweathermap.org/current).
+It appears to provide access to weather data
+around the world, though it is apparently
+primarily targeted at USA.
+The OpenWeatherMap service also has
+an API for
+[weather stations](https://openweathermap.org/stations)
+that can be used to manage personal weather stations,
+to submit observations with those weather stations,
+and view measurements based on the observations
+submitted by those weather stations.
+Unlike our API, which supports viewing all the
+weather observations submitted to the API,
+it is apparently possible to
+only view the measurement based on the
+observations made by user's own
+weather stations through this API.
+In other words, it is not possible to view
+the individual observations, but only
+the measurements based on the gathered
+observations.
+However, the current weather data API can
+then be used to view general weather data,
+but that is not the same as viewing
+individual observations.
+This weather stations API is apparently quite
+similar to our API.
+It appears to be a CRUD REST API,
+because it uses REST-type URIs,
+which support the basic CRUD operations,
+GET, POST, PUT, and DELETE.
+It is not a hypermedia API though.
 
+Another example of a similar API is
+[weatherstack](https://weatherstack.com/).
+It has clear documentation, which tells
+that it supports
+viewing current and historical weather data
+and getting weather forecasts.
+It appears to not support connecting
+any personal weather stations nor
+submitting any observations.
+It appears to be a pure REST API,
+because it has clear resources that
+can only be GET'd to get JSON-formatted
+weather data.
+The weatherstack API has some simple example
+clients written in different programming
+languages in its documentation.
 
 
 ## Resources allocation
