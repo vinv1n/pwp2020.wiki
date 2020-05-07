@@ -214,7 +214,16 @@ Comment where you encountered the main difficulties while doing your project wor
 
 
 
-:pencil2: *Write here your text*
+Probably one of the hardest parts was designing the API properly.
+The fact that we had to move the resources to better URIs,
+because the original URIs were not very good
+semantically,
+supports this statement.
+Apparently designing and implementing the tests for the API
+was at least quite time-consuming too.
+Implementing the API would have been easier,
+if we had used more time and brain resources
+to designing the API better.
 
 
 
@@ -252,7 +261,51 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
+The following is Risto's opinion.
+Overall, I think that the course was
+quite well organised and
+certainly introduced me well to hypermedia,
+which is a topic that I did not know beforehand.
+Especially the ability to complete the project
+with the strategy of only one final deadline
+was very great, because I was so busy that
+I would not have been able to keep up with
+the mid-course project deadlines.
+Fortunately, the other members of my group
+were in a similar situation too.
+I think that the vast amount of terms that we
+had to learn and understand to be able to
+understand hypermedia and design the API
+was quite confusing.
+At least to me, all the profiles and schemas
+and their companions were not very clear,
+at least not when we had to design the API.
+In some way, it could be useful to
+emphasise those terms a bit more,
+especially if we need to understand them
+to be able to design the API properly.
+The fact that specifically Mason was used
+in this course as kind of the only true hypermedia
+format was slightly uncomfortable to me,
+because it is quite explicit as a format,
+which feels like too bloated to me.
+When I read about Collection+JSON,
+I liked its clean format a lot,
+although during the course I came to realise
+that it is not perfect for every situation either.
+Of course, I do understand that the explicitness
+of Mason makes it quite easy to understand
+and to show the features and purposes
+of hypermedia.
+As a sidenote, all the "bloquote" tags in the wiki pages
+should probably be "blockquote" tags.
+This bothered me every time I wrote anything
+to the wiki pages.
+The structure of the wiki pages is also not
+that clear when viewed with a normal text editor,
+because of the explicit HTML formatting.
+Using pure Markdown would allow the pages to
+look more clear.
 
 
 ## Resources allocation
