@@ -74,7 +74,16 @@ A list of all implemented resources. Consider that not all resources that you ha
 
 
 
-:pencil2: *Write here your text*
+| **URI** |**GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
+|:-------:|:-----:|:-----:|:-------:|:------:|:--------:|
+| `/api/observations/`                        | list all observations, possibly filtered by location or some other criteria | not supported | not supported | create a new observation | not supported |
+| `/api/observations/{observation_id}`        | get information of a specific observation | update a specific observation with given data | not supported | not supported | delete a specific observation |
+| `/api/users/`                               | list all users | not supported | not supported | create a new user account | not supported |
+| `/api/users/{user_id}`                      | get information of a specific user | modify information of a specific user | not supported | not supported | delete a specific user |
+| `/api/users/{user_id}/devices/`                             | get devices of a specific user | not supported | not supported | create a new device for a specific user | not supported |
+| `/api/users/{user_id}/devices/{device_id}`                  | get information of a specific device | update information of a specific device | not supported | not supported | delete a specific device |
+| `/api/users/{user_id}/groups/`              | get device groups belonging to a specific user | not supported | not supported | create a new device group belonging to a specific user | not supported |
+| `/api/users/{user_id}/groups/{group_id}`    | get information of a specific device group belonging to a specific user | update information of a specific device group belonging to a specific user | not supported | not supported | delete a specific device group belonging to a specific user |
 
 
 
