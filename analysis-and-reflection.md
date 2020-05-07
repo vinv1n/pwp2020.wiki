@@ -177,6 +177,21 @@ even have been possible.
 At least for me it would have been
 very challenging to use any more time to this.
 
+Atte: I also learned that although the importance of the design phase
+can not be stressed out enough,
+it is still likely that a lot of alterations to the
+design will happen in the implementation phase.
+A more well-refined design would have
+sped up the implementation and testing process, too.
+Also, now thinking back I would propably choose a different
+hypermedia format. We chose to use collection+json,
+but that I know better, I don't think it is ideal.
+What I also learned, is that it might not be smart or realistic
+to work full time while also having multiple
+project courses at the university.
+All in all, three persons can put up a quite nice project
+even with limited resources.
+
 
 
 ## Comments about the project
@@ -224,6 +239,10 @@ was at least quite time-consuming too.
 Implementing the API would have been easier,
 if we had used more time and brain resources
 to designing the API better.
+The lack of API design showed in the middle of project as we hadn't
+thought about utilizing hypermedia efficiently from the beginning.
+The user, device and devicegroup concepts we had planned
+didn't really fit into a hypermedia navigation scheme as they were.
 
 
 
@@ -306,6 +325,10 @@ that clear when viewed with a normal text editor,
 because of the explicit HTML formatting.
 Using pure Markdown would allow the pages to
 look more clear.
+
+Atte: Once again, great work with the lovelace exercises!
+I guess the checker could give more feedback and hints for some of the assignments,
+but I understand that it's a never ending task with endless number of different pitfalls.
 
 
 ## Resources allocation
