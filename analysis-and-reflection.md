@@ -192,7 +192,7 @@ project courses at the university.
 All in all, three persons can put up a quite nice project
 even with limited resources.
 
-
+Juho: I have to agree with Atte on the importance of design phase. Furthermore I think that the we should have put more thought into database design, which was left with quite small amount of consideration. 
 
 ## Comments about the project
 
