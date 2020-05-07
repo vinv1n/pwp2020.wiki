@@ -330,6 +330,8 @@ Atte: Once again, great work with the lovelace exercises!
 I guess the checker could give more feedback and hints for some of the assignments,
 but I understand that it's a never ending task with endless number of different pitfalls.
 
+Juho: Overall I think that the course was quite good look into web development. The project at least in my opinion gave good look what web development actually is. 
+
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
