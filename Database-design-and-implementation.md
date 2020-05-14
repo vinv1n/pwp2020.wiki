@@ -296,7 +296,7 @@ In this section you can get a maximum of <strong>3.0</strong> points.
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Database design, initial implementation and tests|Juho|5h| 
+|Database design, initial implementation and tests|Juho|8h| 
 |Documentation|Juho|1h| 
 |||| 
 |||| 
