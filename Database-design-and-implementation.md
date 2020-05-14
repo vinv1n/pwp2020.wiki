@@ -298,6 +298,6 @@ In this section you can get a maximum of <strong>3.0</strong> points.
 |:------: |:----------:|:----------------:|
 |Database design, initial implementation and tests|Juho|8h| 
 |Documentation|Juho|1h| 
-|||| 
-|||| 
+|Verifying tests|Atte|0.5h| 
+|Fixing database issues|Atte|5h| 
 |||| 

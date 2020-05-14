@@ -212,7 +212,7 @@ In this section you can get a maximum of <strong>12</strong> points:
 |:------: |:----------:|:----------------:|
 | Resource implementation | Risto | 14 h | 
 |Api implementation and unitests|Juho|15h| 
-|||| 
+|Api implementation|Atte|25h| 
 |||| 
 
 

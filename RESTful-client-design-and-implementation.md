@@ -319,5 +319,5 @@ Draw the screen workflow of your client (which are the possible screens that you
 | Client application description | Risto | 1 h | 
 | Client design | Risto | 1 h | 
 | Client implementation | Risto | 17 h | 
-|||| 
+| Manual testing | Atte | 1 h | 
 |||| 

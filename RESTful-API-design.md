@@ -368,3 +368,6 @@ only on the client side.
 | API design | Risto | 20 h | 
 | REST conformance | Risto | 1 h | 
 |Api design|Juho|2h|
+|Initial Api design|Atte|2h|
+|Api redesign|Atte|10h|
+|Resource and relation redesign|Atte|1h|

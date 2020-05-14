@@ -300,5 +300,5 @@ languages in its documentation.
 | Overall meeting at the beginning of the course | Risto | 3 h | 
 | Related work | Risto | 1 h | 
 |System design and research|Juho|4h| 
-|||| 
+|Design and conceptualization|Atte|4h| 
 |||| 
