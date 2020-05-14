@@ -370,4 +370,4 @@ only on the client side.
 |Api design|Juho|2h|
 |Initial Api design|Atte|2h|
 |Api redesign|Atte|10h|
-|Resource and relation redesign|Atte|1h|
+|Resource and relation redesign|Atte|2h|
