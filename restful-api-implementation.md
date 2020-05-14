@@ -211,7 +211,7 @@ In this section you can get a maximum of <strong>12</strong> points:
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 | Resource implementation | Risto | 14 h | 
-|||| 
+|Api implementation and unitests|Juho|15h| 
 |||| 
 |||| 
 
