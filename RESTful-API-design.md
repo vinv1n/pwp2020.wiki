@@ -367,4 +367,4 @@ only on the client side.
 | Uniform interface | Risto | 2 h | 
 | API design | Risto | 20 h | 
 | REST conformance | Risto | 1 h | 
-||||
+|Api design|Juho|2h|
