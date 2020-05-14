@@ -363,7 +363,8 @@ only on the client side.
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+| Resources and relations | Risto | 1 h | 
+| Uniform interface | Risto | 2 h | 
+| API design | Risto | 20 h | 
+| REST conformance | Risto | 1 h | 
+||||

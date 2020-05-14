@@ -316,8 +316,8 @@ Draw the screen workflow of your client (which are the possible screens that you
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
+| Client application description | Risto | 1 h | 
+| Client design | Risto | 1 h | 
+| Client implementation | Risto | 17 h | 
 |||| 
 |||| 

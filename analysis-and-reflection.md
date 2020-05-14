@@ -336,7 +336,7 @@ Juho: Overall I think that the course was quite good look into web development. 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+| Writing analysis and reflection | Risto | 1 h | 
 |||| 
 |||| 
 |||| 

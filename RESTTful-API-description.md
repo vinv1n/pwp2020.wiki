@@ -297,8 +297,8 @@ languages in its documentation.
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
+| Overall meeting at the beginning of the course | Risto | 3 h | 
+| Related work | Risto | 1 h | 
 |||| 
 |||| 
 |||| 
